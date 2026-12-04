@@ -13,10 +13,10 @@
   <a href="mailto:niajulnaim@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-### About me
+### About
 
-- I build web applications with React, TypeScript, Node.js and PostgreSQL.
-- I work on a machine learning study on early dengue detection, based on interviews with 1,018 patients at Dhaka Medical College Hospital.
+- Builds web applications with React, TypeScript, Node.js and PostgreSQL.
+- Works on a machine learning study on early dengue detection, based on interviews with 1,018 patients at Dhaka Medical College Hospital.
 - Currently learning more about machine learning and software engineering.
 
 ### Featured work
