@@ -1,98 +1,37 @@
-<!-- ========================= HEADER ========================= -->
-
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:0D2A46,100:08A6B5&height=210&section=header&text=Md.%20Niazul%20Islam%20Naim&fontSize=42&fontColor=F8FAFC&fontAlignY=42&animation=fadeIn"
-    width="100%"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:0D2A46,100:08A6B5&height=200&section=header&text=Md.%20Niazul%20Islam%20Naim&fontSize=42&fontColor=F8FAFC&fontAlignY=40&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
-  <strong>💻 Software Developer &nbsp;•&nbsp; ⚡ Tech Enthusiast &nbsp;•&nbsp; 🤖 AI Enthusiast</strong>
-</p>
-
-<br>
-
-<!-- ========================= SOCIAL ========================= -->
-
-<p align="center">
-
-  <a href="https://www.linkedin.com/in/niazulnaim">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-    />
-  </a>
-
-  <a href="https://www.facebook.com/md.niazulnaim">
-    <img
-      src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"
-    />
-  </a>
-
-</p>
-
-<br>
-
-<!-- ========================= PRIMARY LANGUAGE ========================= -->
-
-<h2 align="center">🐍 Primary Language</h2>
-
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=python"
-    height="68"
-  />
+  <strong>Computer Science & Engineering · Web Development · Machine Learning</strong><br>
+  Final-year CSE student at Daffodil International University, Dhaka
 </p>
 
 <p align="center">
-  <strong>Python</strong>
+  <a href="https://niazulnaimportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0D2A46?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/niazulnaim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:niajulnaim@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<br>
+### About me
 
-<!-- ========================= TECHNOLOGIES ========================= -->
+- I build web applications with React, TypeScript, Node.js and PostgreSQL.
+- I work on a machine learning study on early dengue detection, based on interviews with 1,018 patients at Dhaka Medical College Hospital.
+- Currently learning more about machine learning and software engineering.
 
-<h2 align="center">⚙️ Technologies</h2>
+### Featured work
+
+| Project | What it is | Links |
+|---|---|---|
+| **Early Dengue Detection** | Symptom-based machine learning study with an open dataset of 1,018 patients | [Website](https://dengue-ml-website.vercel.app) · [Code](https://github.com/Niazul11/dengue-symptom-ml) · [Dataset](https://doi.org/10.17632/t2h5528tc4.1) |
+| **ThreadFlow** | Garment manufacturing and export management system | [Live](https://threadflow-five.vercel.app) · [Code](https://github.com/Niazul11/threadflow) |
+| **TechPulse** | Electronics e-commerce website | [Live](https://techpulse-sooty.vercel.app) · [Code](https://github.com/Niazul11/techpulse) |
+| **Hut Bazar** | 2D rural market simulation in C++ and OpenGL | [Code](https://github.com/Niazul11/Hut-Bazar-OpenGL) |
+
+### Tools and technologies
 
 <p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=python,java,cpp,javascript,react"
-    height="56"
-  />
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,react,html,css,tailwind,nodejs,express,postgres,mysql,prisma,firebase,sklearn,git,vercel,linux&perline=10" />
 </p>
 
-<br>
-
-<!-- ========================= CURRENTLY EXPLORING ========================= -->
-
-<h2 align="center">🔭 Currently Exploring</h2>
-
-<p align="center">
-  Artificial Intelligence &nbsp;•&nbsp;
-  Machine Learning &nbsp;•&nbsp;
-  Data Analysis &nbsp;•&nbsp;
-  Software Engineering
-</p>
-
-<br>
-
-<!-- ========================= QUOTE ========================= -->
-
-<p align="center">
-  <em>“Life is a journey — stay happy, keep moving, and enjoy the way.”</em>
-</p>
-
-<br>
-
-<!-- ========================= FOOTER ========================= -->
-
-<p align="center">
-  <em><strong style="color:#F8FAFC;">Learning&nbsp;&nbsp;|&nbsp;&nbsp;Building</strong></em>
-</p>
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:123B66,100:08A6B5&height=100&section=footer"
-    width="100%"
-  />
-</p>
+<p align="center"><em>Life is a journey — stay happy, keep moving, and enjoy the way.</em></p>
