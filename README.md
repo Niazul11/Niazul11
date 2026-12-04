@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Computer Science & Engineering · Web Development · Machine Learning</strong><br>
-  Final-year CSE student at Daffodil International University, Dhaka
+  CSE graduate, Daffodil International University, Dhaka
 </p>
 
 <p align="center">
