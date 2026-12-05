@@ -24,14 +24,14 @@
 | Project | What it is | Links |
 |---|---|---|
 | **Early Dengue Detection** | Symptom-based machine learning study with an open dataset of 1,018 patients | [Website](https://dengue-ml-website.vercel.app) · [Code](https://github.com/Niazul11/dengue-symptom-ml) · [Dataset](https://doi.org/10.17632/t2h5528tc4.1) |
-| **ThreadFlow** | Garment manufacturing and export management system | [Live](https://threadflow-five.vercel.app) · [Code](https://github.com/Niazul11/threadflow) |
-| **TechPulse** | Electronics e-commerce website | [Live](https://techpulse-sooty.vercel.app) · [Code](https://github.com/Niazul11/techpulse) |
+| **ThreadFlow** | Garment order tracking: sewing output, quality checks and shipment (React, Express, PostgreSQL) | [Live](https://threadflow-five.vercel.app) · [Code](https://github.com/Niazul11/threadflow) |
+| **TechPulse** | Electronics shop with cart, wishlist and cash-on-delivery checkout (React, Express, PostgreSQL) | [Live](https://techpulse-sooty.vercel.app) · [Code](https://github.com/Niazul11/techpulse) |
 | **Hut Bazar** | 2D rural market simulation in C++ and OpenGL | [Code](https://github.com/Niazul11/Hut-Bazar-OpenGL) |
 
 ### Tools and technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,react,html,css,tailwind,nodejs,express,postgres,mysql,prisma,firebase,sklearn,git,vercel,linux&perline=10" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,react,html,css,tailwind,nodejs,express,postgres,sklearn,git,github,vercel&perline=8" />
 </p>
 
 <p align="center"><em>Life is a journey — stay happy, keep moving, and enjoy the way.</em></p>
