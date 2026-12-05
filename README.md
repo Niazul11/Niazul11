@@ -31,7 +31,7 @@
 ### Tools and technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,react,html,css,tailwind,nodejs,express,postgres,sklearn,git,github,vercel&perline=8" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,react,html,css,tailwind,nodejs,express,postgres,mysql,sklearn,git,github,vercel&perline=8" />
 </p>
 
 <p align="center"><em>Life is a journey — stay happy, keep moving, and enjoy the way.</em></p>
