@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://niazulnaimportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0D2A46?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://niazulnaim.pages.dev"><img src="https://img.shields.io/badge/Portfolio-0D2A46?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/niazulnaim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:niajulnaim@gmail.com"><img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -18,14 +18,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://threadflow-five.vercel.app"><img src="assets/threadflow.jpg" width="100%" alt="ThreadFlow dashboard"></a><br>
+      <a href="https://threadflow.niajulnaim.workers.dev"><img src="assets/threadflow.jpg" width="100%" alt="ThreadFlow dashboard"></a><br>
       <b>ThreadFlow</b><br>Garment orders, from booking to shipment<br>
-      <a href="https://threadflow-five.vercel.app">Live</a> · <a href="https://github.com/Niazul11/threadflow">Code</a>
+      <a href="https://threadflow.niajulnaim.workers.dev">Live</a> · <a href="https://github.com/Niazul11/threadflow">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://techpulse-sooty.vercel.app"><img src="assets/techpulse.jpg" width="100%" alt="TechPulse home page"></a><br>
+      <a href="https://techpulse.niajulnaim.workers.dev"><img src="assets/techpulse.jpg" width="100%" alt="TechPulse home page"></a><br>
       <b>TechPulse</b><br>Electronics shop with cash on delivery<br>
-      <a href="https://techpulse-sooty.vercel.app">Live</a> · <a href="https://github.com/Niazul11/techpulse">Code</a>
+      <a href="https://techpulse.niajulnaim.workers.dev">Live</a> · <a href="https://github.com/Niazul11/techpulse">Code</a>
     </td>
   </tr>
   <tr>
@@ -42,9 +42,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://drop-tower-telemetry-lab.vercel.app"><img src="assets/drop-tower.jpg" width="100%" alt="Drop Tower Telemetry Lab"></a><br>
+      <a href="https://drop-tower-niazul.pages.dev"><img src="assets/drop-tower.jpg" width="100%" alt="Drop Tower Telemetry Lab"></a><br>
       <b>Drop Tower Lab</b><br>A 3D free-fall experiment on four planets<br>
-      <a href="https://drop-tower-telemetry-lab.vercel.app">Live</a> · <a href="https://github.com/Niazul11/drop-tower-telemetry-lab">Code</a>
+      <a href="https://drop-tower-niazul.pages.dev">Live</a> · <a href="https://github.com/Niazul11/drop-tower-telemetry-lab">Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Niazul11/Hut-Bazar-OpenGL"><img src="assets/hut-bazar.jpg" width="100%" alt="Hut Bazar at night"></a><br>
