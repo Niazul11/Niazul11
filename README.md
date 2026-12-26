@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Computer Science & Engineering · Web Development · Machine Learning</strong><br>
-  Final-year CSE student at Daffodil International University, Dhaka
+  CSE graduate, Daffodil International University, Dhaka
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
 ### About
 
 - Builds full-stack web applications with React, TypeScript, Node.js and PostgreSQL.
+- B.Sc. in Computer Science and Engineering, December 2026. Thesis: "Early detection of dengue infection using machine learning".
 - Co-first author of an open study on dengue and machine learning, based on interviews with 1,018 patients at Dhaka Medical College Hospital.
 - Currently learning more about machine learning and software engineering.
 
