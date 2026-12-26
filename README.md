@@ -32,6 +32,7 @@ Five models compared on 22 interview answers, with nested cross-validation and c
 | **ThreadFlow** | Garment order tracking: sewing output, quality checks and shipment | React, Express, PostgreSQL | [Live](https://threadflow-five.vercel.app) · [Code](https://github.com/Niazul11/threadflow) |
 | **TechPulse** | Electronics shop with cart, wishlist and cash-on-delivery checkout | React, Express, PostgreSQL | [Live](https://techpulse-sooty.vercel.app) · [Code](https://github.com/Niazul11/techpulse) |
 | **Drop Tower Telemetry Lab** | 3D drop-tower physics simulation with real-time telemetry | React, Three.js | [Live](https://drop-tower-telemetry-lab.vercel.app) · [Code](https://github.com/Niazul11/drop-tower-telemetry-lab) |
+| **File System Simulator** | Unix-style file system with a journal that survives power cuts, shown block by block | TypeScript, React | [Live](https://niazul11.github.io/file-system-simulator/) · [Code](https://github.com/Niazul11/file-system-simulator) |
 | **Hut Bazar** | Animated rural market with day, night and weather | C++, OpenGL | [Code](https://github.com/Niazul11/Hut-Bazar-OpenGL) |
 
 ### Tools and technologies
