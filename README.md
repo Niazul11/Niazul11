@@ -1,43 +1,74 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:0D2A46,100:08A6B5&height=200&section=header&text=Md.%20Niazul%20Islam%20Naim&fontSize=42&fontColor=F8FAFC&fontAlignY=40&animation=fadeIn" alt="Md. Niazul Islam Naim" width="100%" />
+  <a href="https://niazul11.github.io/file-system-simulator/">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-phone.svg">
+      <source media="(max-width: 600px)" srcset="assets/banner-light-phone.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+      <img src="assets/banner-light.svg" width="100%" alt="Md. Niazul Islam Naim, CSE graduate from Dhaka. An animated map of a small disk: a file is written, the power goes out, and after the restart the journal finishes the work.">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <strong>Computer Science & Engineering · Web Development · Machine Learning</strong><br>
-  CSE graduate, Daffodil International University, Dhaka
+  <sub>This replays a real run of my <a href="https://niazul11.github.io/file-system-simulator/">File System Simulator</a>. The power goes out after 21 writes, and nothing is lost. <a href="assets/banner.mjs">How the banner is drawn</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://niazulnaimportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0D2A46?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/niazulnaim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:niajulnaim@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://niazulnaimportfolio.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/niazulnaim"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:niajulnaim@gmail.com"><b>Email</b></a>
 </p>
 
-### About
-
-- Builds full-stack web applications with React, TypeScript, Node.js and PostgreSQL.
-- B.Sc. in Computer Science and Engineering, December 2026. Thesis: "Early detection of dengue infection using machine learning".
-- Co-first author of an open study on dengue and machine learning, based on interviews with 1,018 patients at Dhaka Medical College Hospital.
-- Currently learning more about machine learning and software engineering.
-
-### Research
-
-**Symptom-based early detection of dengue infection using machine learning in Bangladesh**<br>
-Five models compared on 22 interview answers, with nested cross-validation and checks for recall bias. The data and code are open.<br>
-[Dataset](https://doi.org/10.17632/t2h5528tc4.1) · [Code](https://github.com/Niazul11/dengue-symptom-ml) · [Website](https://dengue-ml-website.vercel.app) · [ORCID](https://orcid.org/0009-0007-5771-2964)
+I am a Computer Science and Engineering graduate of Daffodil International University. I build web applications with React, TypeScript, Node.js and PostgreSQL, and I like the parts that are easy to get wrong: two people pressing the same button at the same moment, or the power going out halfway.
 
 ### Projects
 
-| Project | What it is | Built with | Links |
-|---|---|---|---|
-| **ThreadFlow** | Garment order tracking: sewing output, quality checks and shipment | React, Express, PostgreSQL | [Live](https://threadflow-five.vercel.app) · [Code](https://github.com/Niazul11/threadflow) |
-| **TechPulse** | Electronics shop with cart, wishlist and cash-on-delivery checkout | React, Express, PostgreSQL | [Live](https://techpulse-sooty.vercel.app) · [Code](https://github.com/Niazul11/techpulse) |
-| **Drop Tower Telemetry Lab** | 3D drop-tower physics simulation with real-time telemetry | React, Three.js | [Live](https://drop-tower-telemetry-lab.vercel.app) · [Code](https://github.com/Niazul11/drop-tower-telemetry-lab) |
-| **File System Simulator** | Unix-style file system with a journal that survives power cuts, shown block by block | TypeScript, React | [Live](https://niazul11.github.io/file-system-simulator/) · [Code](https://github.com/Niazul11/file-system-simulator) |
-| **Hut Bazar** | Animated rural market with day, night and weather | C++, OpenGL | [Code](https://github.com/Niazul11/Hut-Bazar-OpenGL) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://threadflow-five.vercel.app"><img src="assets/threadflow.jpg" width="100%" alt="ThreadFlow dashboard with orders and their progress"></a>
+      <p><b>ThreadFlow</b><br>Follows a garment order from booking to shipment. Row locks keep the numbers right when two people save at once.</p>
+      <p><sub>React, Express, PostgreSQL</sub><br><a href="https://threadflow-five.vercel.app">Open app</a> · <a href="https://github.com/Niazul11/threadflow">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://techpulse-sooty.vercel.app"><img src="assets/techpulse.jpg" width="100%" alt="TechPulse shop home page"></a>
+      <p><b>TechPulse</b><br>An electronics shop with cash on delivery. Two customers cannot both buy the last item.</p>
+      <p><sub>React, Express, PostgreSQL</sub><br><a href="https://techpulse-sooty.vercel.app">Open shop</a> · <a href="https://github.com/Niazul11/techpulse">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://niazul11.github.io/file-system-simulator/"><img src="assets/file-system.jpg" width="100%" alt="File System Simulator with a terminal and a map of the disk"></a>
+      <p><b>File System Simulator</b><br>A Unix-style file system on an 8 KB disk. The tests cut the power after every single write.</p>
+      <p><sub>TypeScript, React</sub><br><a href="https://niazul11.github.io/file-system-simulator/">Open simulator</a> · <a href="https://github.com/Niazul11/file-system-simulator">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://drop-tower-telemetry-lab.vercel.app"><img src="assets/drop-tower.jpg" width="100%" alt="Drop Tower Telemetry Lab start page"></a>
+      <p><b>Drop Tower Telemetry Lab</b><br>Drop a capsule on Earth, the Moon, Mars or Jupiter, and read its speed and g-force.</p>
+      <p><sub>React, Three.js</sub><br><a href="https://drop-tower-telemetry-lab.vercel.app">Open lab</a> · <a href="https://github.com/Niazul11/drop-tower-telemetry-lab">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://dengue-ml-website.vercel.app"><img src="assets/dengue.jpg" width="100%" alt="Website of the dengue study"></a>
+      <p><b>Early dengue detection</b> (thesis)<br>Five models compared on interviews with 1,018 patients at Dhaka Medical College Hospital, with checks for recall bias. Co-first author.</p>
+      <p><sub>Python, scikit-learn</sub><br><a href="https://dengue-ml-website.vercel.app">Website</a> · <a href="https://github.com/Niazul11/dengue-symptom-ml">Code</a> · <a href="https://doi.org/10.17632/t2h5528tc4.1">Open dataset</a> · <a href="https://orcid.org/0009-0007-5771-2964">ORCID</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Niazul11/Hut-Bazar-OpenGL"><img src="assets/hut-bazar.jpg" width="100%" alt="Hut Bazar at night, with lamps and a crescent moon"></a>
+      <p><b>Hut Bazar</b><br>A village market by day, by night and in the rain, drawn with OpenGL shapes and no image files.</p>
+      <p><sub>C++, OpenGL</sub><br><a href="https://github.com/Niazul11/Hut-Bazar-OpenGL">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-### Tools and technologies
+### Tools I use
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,react,html,css,tailwind,nodejs,express,postgres,mysql,sklearn,git,github,vercel&perline=8" alt="JavaScript, TypeScript, Python, C++, React, HTML, CSS, Tailwind CSS, Node.js, Express, PostgreSQL, MySQL, scikit-learn, Git, GitHub and Vercel" />
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,react,html,css,tailwind,nodejs,express,postgres,mysql,sklearn,git,github,vercel&perline=16" alt="JavaScript, TypeScript, Python, C++, React, HTML, CSS, Tailwind CSS, Node.js, Express, PostgreSQL, MySQL, scikit-learn, Git, GitHub and Vercel">
 </p>
+
+### Education
+
+**B.Sc. in Computer Science and Engineering**, Daffodil International University, December 2026<br>
+Thesis: *Early detection of dengue infection using machine learning*
