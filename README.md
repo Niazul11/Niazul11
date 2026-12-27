@@ -35,8 +35,8 @@
       <a href="https://dengue-ml-website.vercel.app">Live</a> · <a href="https://github.com/Niazul11/dengue-symptom-ml">Code</a> · <a href="https://doi.org/10.17632/t2h5528tc4.1">Dataset</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://niazul11.github.io/file-system-simulator/"><img src="assets/file-system.jpg" width="100%" alt="File System Simulator"></a><br>
-      <b>File System Simulator</b><br>See how a computer saves files on a disk<br>
+      <a href="https://niazul11.github.io/file-system-simulator/"><img src="assets/file-system.jpg" width="100%" alt="Linux File Manager"></a><br>
+      <b>Linux File Manager</b><br>Folders below, a Linux terminal above<br>
       <a href="https://niazul11.github.io/file-system-simulator/">Live</a> · <a href="https://github.com/Niazul11/file-system-simulator">Code</a>
     </td>
   </tr>
