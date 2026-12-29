@@ -42,8 +42,8 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://drop-tower-niazul.pages.dev"><img src="assets/drop-tower.jpg" width="100%" alt="Drop Tower Telemetry Lab"></a><br>
-      <b>Drop Tower Lab</b><br>A 3D free-fall experiment on four planets<br>
+      <a href="https://drop-tower-niazul.pages.dev"><img src="assets/drop-tower.jpg" width="100%" alt="Drop Tower with Earth and the Moon side by side"></a><br>
+      <b>Drop Tower</b><br>A 3D ride simulator with real physics<br>
       <a href="https://drop-tower-niazul.pages.dev">Live</a> · <a href="https://github.com/Niazul11/drop-tower-telemetry-lab">Code</a>
     </td>
     <td width="50%" valign="top">
