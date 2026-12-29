@@ -1,7 +1,7 @@
 <a href="https://niazulnaim.pages.dev">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/dhaka-small.svg">
-    <img src="assets/dhaka.svg" width="100%" alt="Hi, I'm Naim. Software developer from Dhaka, Bangladesh. An evening in Dhaka with the Parliament House, the metro and kites.">
+    <img src="assets/dhaka.svg" width="100%" alt="Hi, I'm Naim. Software developer. A city at sunset with a metro train and kites.">
   </picture>
 </a>
 
@@ -11,7 +11,7 @@
   <a href="mailto:niajulnaim@gmail.com"><img src="assets/email.svg" height="46" alt="Email me"></a>
 </p>
 
-I'm a software developer from Dhaka, Bangladesh. I recently graduated from Daffodil International University, and I enjoy building websites and apps that solve real problems. I mostly work with TypeScript, React and Python.
+I'm a software developer and a recent graduate of Daffodil International University. I enjoy building websites and apps that solve real problems. I mostly work with TypeScript, React and Python.
 
 > [!NOTE]
 > I'm looking for a full-time job. If you have an opening, please [email me](mailto:niajulnaim@gmail.com).
