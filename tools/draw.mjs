@@ -8,7 +8,7 @@ const OUT = process.argv[2] ?? 'out';
 const here = path.dirname(process.argv[1]);
 const letters = JSON.parse(fs.readFileSync(path.join(here, 'letters.json')));
 
-const CREAM = '#fff6ec', SOFT = '#d3b4bd', HOT = '#ff8a33', LINE = '#4a2c55';
+const CREAM = '#fff6ec', SOFT = '#eadbe0', HOT = '#ff8a33', LINE = '#4a2c55';
 const HEAT = ['#33203f', '#8a4462', '#c9524c', '#ff8a33', '#ffd08a'];
 
 // ---------- data ----------
@@ -96,10 +96,10 @@ function city({ days, merged, repos }, small) {
   now = run || (() => { let n = 0; for (const d of days.slice(0, -1)) n = d.count ? n + 1 : 0; return n; })();
   const facts = [[total, 'contributions this year'], [best, 'days, longest streak'], [merged, 'merged pull requests'], [repos.length, 'public repositories']];
   s += text('My last 8 weeks on GitHub', small ? 26 : 36, small ? 48 : 54, small ? 25 : 29, CREAM, 700);
-  s += text('Each building is one day of contributions.', small ? 26 : 36, small ? 76 : 84, small ? 17 : 17.5, SOFT);
+  s += text('Each building is one day of contributions.', small ? 26 : 36, small ? 76 : 84, small ? 19 : 20, SOFT);
   facts.forEach(([n, t], i) => {
     const x = small ? 26 + (i % 2) * 226 : 664, y = small ? 480 + Math.floor(i / 2) * 78 : 112 + i * 92;
-    s += `<g class="fact" style="animation-delay:${.3 + i * .18}s">${text(String(n), x, y, small ? 40 : 48, i ? CREAM : HOT, 700)}${small ? text(t, x, y + 24, 16.5, SOFT) : text(t, x, y + 25, 18, SOFT)}</g>`;
+    s += `<g class="fact" style="animation-delay:${.3 + i * .18}s">${text(String(n), x, y, small ? 40 : 48, i ? CREAM : HOT, 700)}${small ? text(t, x, y + 25, 18.5, SOFT) : text(t, x, y + 27, 20, SOFT)}</g>`;
   });
   const css = `.up{transform-box:fill-box;transform-origin:50% 100%;animation:up 16s cubic-bezier(.2,.9,.3,1) infinite both}.roof{animation:roof 16s cubic-bezier(.2,.9,.3,1) infinite both}@keyframes up{0%{transform:scaleY(0)}9%,93%{transform:none}100%{transform:scaleY(0)}}@keyframes roof{0%{transform:translateY(var(--h))}9%,93%{transform:none}100%{transform:translateY(var(--h))}}.win{animation:win 8s step-end infinite}@keyframes win{55%{opacity:.12}75%{opacity:.85}}.tree{animation:tree 4s ease-in-out infinite alternate}@keyframes tree{from{transform:rotate(-3deg)}to{transform:rotate(4deg)}}.tag{animation:tag 16s infinite both}@keyframes tag{0%,11%{opacity:0;transform:translateY(8px)}14%,91%{opacity:1;transform:none}93%,100%{opacity:0}}.fact{animation:fact .9s ease-out both}@keyframes fact{from{opacity:0;transform:translateX(16px)}}`;
   return page(W, H, css, s);
@@ -121,7 +121,7 @@ function metro({ days }, small) {
   const at = [0]; for (let i = 1; i < way.length; i++) at.push(at[i - 1] + .13 * Math.abs(way[i][0] - way[i - 1][0] || 1));
   const T = at.at(-1) + 3;
   const pos = ([c, r]) => [x0 + c * step + cell / 2, y0 + r * step + cell / 2];
-  let s = text(small ? 'Contribution calendar' : 'Contribution calendar', small ? 26 : 36, 50, small ? 25 : 29, CREAM, 700) + text(`Last ${weeks} weeks`, small ? 26 : 36, small ? 77 : 80, 17.5, SOFT), css = '';
+  let s = text(small ? 'Contribution calendar' : 'Contribution calendar', small ? 26 : 36, 50, small ? 25 : 29, CREAM, 700) + text(`Last ${weeks} weeks`, small ? 26 : 36, small ? 78 : 81, small ? 19 : 20, SOFT), css = '';
   for (const d of shown) {
     const [x, y] = pos([d.c, d.r]), key = `${d.c},${d.r}`;
     s += `<rect x="${(x - cell / 2).toFixed(1)}" y="${(y - cell / 2).toFixed(1)}" width="${cell.toFixed(1)}" height="${cell.toFixed(1)}" rx="${(cell * .22).toFixed(1)}" fill="${HEAT[0]}"/>`;
