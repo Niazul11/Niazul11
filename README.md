@@ -1,17 +1,8 @@
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Md. Niazul Islam Naim">
-</p>
+# Hi, I'm Naim. I make websites and apps that are easy to use.
 
-<p align="center">
-  <b>CSE graduate, web developer, machine learning</b><br>
-  Daffodil International University, Dhaka
-</p>
+I live in Dhaka and just finished university. I like taking an everyday problem, like keeping track of garment orders, and making something simple out of it.
 
-<p align="center">
-  <a href="https://niazulnaim.pages.dev"><img src="https://img.shields.io/badge/Portfolio-0D2A46?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/niazulnaim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:niajulnaim@gmail.com"><img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+[Portfolio](https://niazulnaim.pages.dev) · [LinkedIn](https://www.linkedin.com/in/niazulnaim) · [Email](mailto:niajulnaim@gmail.com)
 
 ### Projects
 
@@ -54,8 +45,4 @@
   </tr>
 </table>
 
-### Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,react,html,css,tailwind,nodejs,express,postgres,mysql,sklearn,git,github,vercel&perline=8" alt="JavaScript, TypeScript, Python, C++, React, HTML, CSS, Tailwind CSS, Node.js, Express, PostgreSQL, MySQL, scikit-learn, Git, GitHub and Vercel">
-</p>
+I mostly write TypeScript and Python.
