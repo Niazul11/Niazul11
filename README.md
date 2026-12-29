@@ -21,7 +21,7 @@ I'm a software developer from Dhaka, Bangladesh. I recently graduated from Daffo
 <p align="center">
   <a href="https://threadflow.niajulnaim.workers.dev"><img src="assets/card-threadflow.svg" width="410" alt="ThreadFlow: order tracking for garment factories, from booking to shipment"></a>
   <a href="https://techpulse.niajulnaim.workers.dev"><img src="assets/card-techpulse.svg" width="410" alt="TechPulse: an online electronics store with budget search and cash on delivery"></a>
-  <a href="https://dengue-ml-website.vercel.app"><img src="assets/card-dengue.svg" width="410" alt="Early dengue detection: my thesis, with data from 1,018 patients"></a>
+  <a href="https://github.com/Niazul11/dengue-symptom-ml"><img src="assets/card-dengue.svg" width="410" alt="Early dengue detection: my thesis, with data from 1,018 patients"></a>
   <a href="https://niazul11.github.io/file-system-simulator/"><img src="assets/card-files.svg" width="410" alt="Linux File Manager: a file manager and terminal in the browser"></a>
 </p>
 
