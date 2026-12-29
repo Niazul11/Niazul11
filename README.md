@@ -21,7 +21,7 @@ I'm a software developer and a recent graduate of Daffodil International Univers
 <p align="center">
   <a href="https://threadflow.niajulnaim.workers.dev"><img src="assets/card-threadflow.svg" width="410" alt="ThreadFlow: order tracking for garment factories, from booking to shipment"></a>
   <a href="https://techpulse.niajulnaim.workers.dev"><img src="assets/card-techpulse.svg" width="410" alt="TechPulse: an online electronics store with budget search and cash on delivery"></a>
-  <a href="https://github.com/Niazul11/dengue-symptom-ml"><img src="assets/card-dengue.svg" width="410" alt="Early dengue detection: my thesis, with data from 1,018 patients"></a>
+  <a href="https://dengue-ml.pages.dev"><img src="assets/card-dengue.svg" width="410" alt="Early dengue detection: my thesis, with data from 1,018 patients"></a>
   <a href="https://niazul11.github.io/file-system-simulator/"><img src="assets/card-files.svg" width="410" alt="Linux File Manager: a file manager and terminal in the browser"></a>
 </p>
 
@@ -33,7 +33,7 @@ I'm a software developer and a recent graduate of Daffodil International Univers
 |---|---|---|
 | ThreadFlow | Order tracking for garment factories | [Live](https://threadflow.niajulnaim.workers.dev) · [Code](https://github.com/Niazul11/threadflow) |
 | TechPulse | Online electronics store with cash on delivery | [Live](https://techpulse.niajulnaim.workers.dev) · [Code](https://github.com/Niazul11/techpulse) |
-| Early dengue detection | My thesis on dengue symptoms, with open data | [Website](https://dengue-ml-website.vercel.app) · [Code](https://github.com/Niazul11/dengue-symptom-ml) · [Data](https://doi.org/10.17632/t2h5528tc4.1) |
+| Early dengue detection | My thesis on dengue symptoms, with open data | [Website](https://dengue-ml.pages.dev) · [Code](https://github.com/Niazul11/dengue-symptom-ml) · [Data](https://doi.org/10.17632/t2h5528tc4.1) |
 | Linux File Manager | Linux file manager and terminal in the browser | [Live](https://niazul11.github.io/file-system-simulator/) · [Code](https://github.com/Niazul11/file-system-simulator) |
 | Drop Tower | Drop tower ride that follows real physics | [Live](https://drop-tower-niazul.pages.dev) · [Code](https://github.com/Niazul11/drop-tower-telemetry-lab) |
 | Hut Bazar | 2D village market made with OpenGL | [Code](https://github.com/Niazul11/Hut-Bazar-OpenGL) |
